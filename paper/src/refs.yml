@@ -1,0 +1,65 @@
+watanabe:
+  type: article
+  title: "Gaussian belief propagation and periodic Jacobi matrices on trees: spectral curve, antibound poles, and fixed points"
+  author: Watanabe, Yusuke
+  date: 2026
+  serial-number:
+    arxiv: "2611.29381"
+  url: https://arxiv.org/abs/2611.29381
+abs:
+  type: article
+  title: "Periodic Jacobi matrices on trees"
+  author: ["Avni, Nir", "Breuer, Jonathan", "Simon, Barry"]
+  date: 2020
+  page-range: "107241"
+  parent:
+    type: periodical
+    title: Advances in Mathematics
+    volume: 379
+  url: https://arxiv.org/abs/1911.02612
+kang:
+  type: article
+  title: "Periodic Jacobi matrices on trees need not have all gaps open"
+  author: Kang, Sungwoo
+  date: 2026
+  serial-number:
+    doi: "10.5281/zenodo.23919706"
+  url: https://doi.org/10.5281/zenodo.23919706
+gvk:
+  type: article
+  title: "Spectra of infinite graphs via freeness with amalgamation"
+  author: ["Garza-Vargas, Jorge", "Kulkarni, Archit"]
+  date: 2019
+  serial-number:
+    arxiv: "1912.10137"
+  url: https://arxiv.org/abs/1912.10137
+lovasz:
+  type: article
+  title: "On graphs not containing independent circuits (in Hungarian)"
+  author: Lovász, László
+  date: 1965
+  page-range: 289-299
+  parent:
+    type: periodical
+    title: Matematikai Lapok
+    volume: 16
+fts:
+  type: article
+  title: "Harmonic analysis for anisotropic random walks on homogeneous trees"
+  author: ["Figà-Talamanca, Alessandro", "Steger, Tim"]
+  date: 1994
+  page-range: 1-68
+  parent:
+    type: periodical
+    title: Memoirs of the American Mathematical Society
+    volume: 110
+sunada:
+  type: article
+  title: "Group C*-algebras and the spectrum of a periodic Schrödinger operator on a manifold"
+  author: Sunada, Toshikazu
+  date: 1992
+  page-range: 180-193
+  parent:
+    type: periodical
+    title: Canadian Journal of Mathematics
+    volume: 44
