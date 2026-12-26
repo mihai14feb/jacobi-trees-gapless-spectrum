@@ -15,7 +15,7 @@ abs:
   parent:
     type: periodical
     title: Advances in Mathematics
-    volume: 379
+    volume: 370
   url: https://arxiv.org/abs/1911.02612
 kang:
   type: article
